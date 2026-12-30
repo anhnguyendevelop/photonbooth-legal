@@ -1,8 +1,4 @@
-# Photon Booth: trang pháp lý
+# Photon Booth: trang pháp lý (địa chỉ cũ)
 
-Chính sách quyền riêng tư và Điều khoản sử dụng của app Photon Booth, đăng bằng GitHub Pages.
-
-- https://anhnguyendevelop.github.io/photonbooth-legal/privacy.html
-- https://anhnguyendevelop.github.io/photonbooth-legal/terms.html
-
-Nguồn gốc nằm ở thư mục `legal/` của repo app; sửa ở đó rồi chép sang đây.
+Các trang đã chuyển sang https://photonbit.dev/photonbooth/ (repo `photon-bit-web`, thư mục `photonbooth/`).
+Repo này chỉ còn chuyển hướng. Giữ lại, đừng tắt GitHub Pages: app bản 1.0.0+21 trở về trước vẫn mở địa chỉ cũ.
